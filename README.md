@@ -1,6 +1,5 @@
 # Vehicle_Rental_Analytics
 Vehicle Rental Management System and Business Analytics using MySQL and Power BI.
-# Vehicle Rental Management and Business Analytics
 
 ## Project Overview
 Developed a Vehicle Rental Management and Business Analytics project to analyze rental operations, revenue performance, customer behavior, and business trends using MySQL and Microsoft Power BI.
